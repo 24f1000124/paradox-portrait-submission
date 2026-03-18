@@ -1,0 +1,6 @@
+{
+  "prompt": "A surreal, uncanny diptych composed as a single wide image. Left panel: Three separate streams of clear blue water flowing downhill through distinct stone channels in a terraced garden — each stream clearly moving downward from left to right. Right panel: The same three streams merge into a single wide river — but the combined river impossibly flows uphill, from right to left, against gravity. The water is the same clear blue. The terraced landscape is realistic, with moss-covered stone walls and lush greenery. The lighting is dramatic late-afternoon golden hour. The composition creates a deeply unsettling feeling — each part behaves normally, but the whole defies what you expect. Photorealistic style, high detail, cinematic composition. The transition between the two panels is seamless — same landscape, same sky. No text, no numbers, no labels, no charts, no mathematical notation. Magazine-quality editorial photography feel. Moody, cerebral atmosphere.",
+  "model": "Google Imagen (Gemini image generation)",
+  "paradox": "Simpson's Paradox",
+  "visual_logic": "Three separate streams each flow downhill individually, but when they merge into one river it impossibly flows uphill — the parts all trend one way, the whole reverses direction."
+}
